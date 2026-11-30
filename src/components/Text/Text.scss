@@ -1,0 +1,9 @@
+@use '../../styles/variables' as *;
+
+.text {
+  margin: 0;
+  color: $color-text-muted;
+  &--sm { font-size: 14px; }
+  &--md { font-size: 16px; }
+  &--lg { font-size: 19px; color: $color-beige; }
+}

@@ -1,0 +1,26 @@
+@use '../../styles/variables' as *;
+
+.tooltip {
+  position: relative;
+  display: inline-block;
+
+  &__bubble {
+    position: absolute;
+    bottom: calc(100% + 12px);
+    left: 50%;
+    transform: translate(-50%, 6px);
+    padding: 6px 14px;
+    white-space: nowrap;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    background: $color-primary;
+    color: $color-bg;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity $transition, transform $transition;
+  }
+
+  &:hover &__bubble,
+  &:focus &__bubble { opacity: 1; transform: translate(-50%, 0); }
+}

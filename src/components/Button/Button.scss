@@ -1,0 +1,26 @@
+@use '../../styles/variables' as *;
+
+.button {
+  display: inline-block;
+  padding: 14px 32px;
+  font-family: $font-body;
+  font-size: 13px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  cursor: pointer;
+  border: 1px solid $color-primary;
+  transition: background $transition, color $transition, border-color $transition;
+
+  &--primary {
+    background: $color-primary;
+    color: $color-bg;
+    &:hover { background: $color-primary-hover; border-color: $color-primary-hover; }
+  }
+
+  &--outline {
+    background: transparent;
+    color: $color-beige;
+    border-color: $color-beige;
+    &:hover { background: $color-beige; color: $color-bg; }
+  }
+}

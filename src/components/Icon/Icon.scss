@@ -1,0 +1,6 @@
+@use '../../styles/variables' as *;
+
+.icon {
+  flex-shrink: 0;
+  color: $color-primary;
+}

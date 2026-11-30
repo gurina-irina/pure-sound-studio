@@ -1,0 +1,28 @@
+@use '../../styles/variables' as *;
+
+.section {
+  padding: $space-xl 0;
+
+  &--alt { background: $color-surface; }
+
+  &__header { margin-bottom: $space-lg; }
+
+  &__subtitle {
+    display: flex;
+    align-items: center;
+    gap: $space-sm;
+    margin-bottom: $space-sm;
+    font-size: 12px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: $color-primary;
+
+    &::after { content: ''; width: 64px; height: 1px; background: $color-primary; }
+  }
+  
+  &--center &__header { text-align: center; }
+  &--center &__subtitle {
+    justify-content: center;
+    &::before { content: ''; width: 64px; height: 1px; background: $color-primary; }
+  }
+}

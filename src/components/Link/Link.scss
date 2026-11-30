@@ -1,0 +1,12 @@
+@use '../../styles/variables' as *;
+
+.link {
+  color: $color-beige;
+  
+  text-decoration: none;
+  transition: color $transition, border-color $transition;
+  
+  &:hover { 
+    color: $color-primary; border-color: $color-primary;
+   }
+}
