@@ -1,0 +1,28 @@
+// Colors
+$color-bg: #151c17;
+$color-surface: #3440392b;
+$color-surface-alt: #100f10;
+$color-primary: #91737e;
+$color-primary-hover: #3d2e34;
+$color-beige: #bca5aa;
+$color-text: #f2e0e0;
+$color-text-muted: #9a8a94;
+$color-border: rgba(81, 52, 52, 0.496);
+
+// Fonts
+$font-heading: 'Cormorant Garamond', 'Times New Roman', serif;
+$font-body: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+$font-gothic: 'UnifrakturMaguntia', serif;
+
+// Layout
+$container-width: 1200px;
+$space-xs: 8px;
+$space-sm: 16px;
+$space-md: 24px;
+$space-lg: 48px;
+$space-xl: 96px;
+$header-height: 88px;
+
+$transition: 0.3s ease;
+$breakpoint-tablet: 900px;
+$breakpoint-mobile: 600px;
