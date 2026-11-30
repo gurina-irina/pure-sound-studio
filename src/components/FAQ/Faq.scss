@@ -1,0 +1,48 @@
+@use '../../styles/variables' as *;
+
+.faq {
+  max-width: 800px;
+  margin: 0 auto;                      // одна колонка по центру
+  border-top: 1px solid $color-border;
+
+  &__item { border-bottom: 1px solid $color-border; }
+
+  &__question {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-md;
+    padding: $space-md 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+    font-family: $font-heading;
+    font-size: 26px;
+    color: $color-text;
+    transition: color $transition;
+
+    &:hover { color: $color-primary; }
+
+    .icon { transition: transform $transition; }   // плюс поворачивается в крестик
+  }
+
+  // раскрытие ответа вниз (анимация высоты без JS)
+  &__answer {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.4s ease;
+  }
+  &__answer-inner {
+    overflow: hidden;
+    min-height: 0;
+    .text { padding-bottom: $space-md; }
+  }
+
+  &__item--open {
+    .faq__answer { grid-template-rows: 1fr; }
+    .faq__question .icon { transform: rotate(45deg); }
+    .faq__question { color: $color-primary; }
+  }
+}
