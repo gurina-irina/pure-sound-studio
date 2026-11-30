@@ -1,0 +1,32 @@
+@use '../../styles/variables' as *;
+
+.header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  height: $header-height;
+  background: transparent;
+  transition: background $transition, border-color $transition;
+  border-bottom: 1px solid transparent;
+
+  &--scrolled {
+    background: rgba($color-bg, 0.92);
+    backdrop-filter: blur(8px);
+    border-bottom-color: $color-border;
+  }
+
+  &__inner {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-md;
+  }
+
+  @media (max-width: $breakpoint-tablet) {
+    &__nav { display: none; }
+  }
+  @media (max-width: $breakpoint-mobile) {
+    &__action { display: none; }
+  }
+}

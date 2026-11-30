@@ -1,0 +1,47 @@
+@use '../../styles/variables' as *;
+
+.footer {
+  padding: $space-xl 0 0;            // снизу 0: нижний отступ даёт footer__bottom
+  background: $color-surface;
+  border-top: 1px solid $color-border;
+
+  &__inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: $space-lg;
+    align-items: start;
+  }
+
+  &__contacts { display: flex; flex-direction: column; gap: $space-sm; }
+  &__contact-list { display: flex; flex-direction: column; gap: $space-sm; color: $color-text-muted; font-size: 15px; }
+  &__label {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: $color-primary;
+  }
+
+  &__links { justify-self: center; }
+  &__socials { justify-self: end; display: flex; gap: $space-md; }
+  &__social-link {
+    display: inline-flex;
+    padding: 10px;
+    border: 1px solid $color-border;
+    transition: border-color $transition;
+    &:hover { border-color: $color-primary; }
+  }
+
+  // линия + копирайт по центру, отступы сверху и снизу одинаковые
+  &__bottom {
+    margin-top: $space-lg;
+    padding: $space-md 0;
+    border-top: 1px solid $color-border;
+    text-align: center;
+  }
+
+  @media (max-width: $breakpoint-tablet) {
+    &__inner { grid-template-columns: 1fr; }
+    &__links, &__socials { justify-self: start; }
+  }
+}

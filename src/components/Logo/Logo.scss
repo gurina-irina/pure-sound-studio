@@ -1,0 +1,14 @@
+@use '../../styles/variables' as *;
+
+.logo {
+  display: inline-block;
+  &__text {
+    font-family: $font-heading;
+    font-size: 28px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: $color-text;
+    transition: color $transition;
+  }
+  &:hover &__text { color: $color-primary; }
+}

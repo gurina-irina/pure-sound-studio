@@ -1,0 +1,8 @@
+@use '../../styles/variables' as *;
+
+.menu {
+  display: flex;
+  gap: $space-md;
+  &--horizontal { flex-direction: row; align-items: center; gap: 36px; }
+  &--vertical { flex-direction: column; gap: $space-sm; }
+}
