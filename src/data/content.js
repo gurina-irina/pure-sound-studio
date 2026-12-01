@@ -12,11 +12,11 @@ export const heroContent = {
   kicker: "Recording Studio",
   title: "PURE SOUND",
   text: "A place where every note is heard. Record, mix and master your music in a space built for sound.",
-  image: "/images/hero-studio.jpg",
+  image: "images/hero-studio.jpg",
 };
 
 export const aboutContent = {
-  image: "/images/about-studio.jpg",
+  image: "images/about-studio.jpg",
   title: "About Us",
   paragraphs: [
     "Pure Sound is an independent recording studio built by musicians for musicians. Our acoustically treated rooms and carefully selected gear help artists capture their sound without compromise.",
@@ -28,21 +28,21 @@ export const services = [
   {
     id: "recording",
     icon: "mic",
-    image: "/images/service-recording.jpg",
+    image: "images/service-recording.jpg",
     title: "Vocal Recording",
     text: "Professional tracking sessions in a treated acoustic space with top-tier microphones and analog gear. We'll capture the perfect take for your track.",
   },
   {
     id: "mixing",
     icon: "mixer",
-    image: "/images/service-mixing.jpg",
+    image: "images/service-mixing.jpg",
     title: "Audio Mixing",
     text: "We'll balance all your recorded tracks, polish the EQ, add effects, and make sure every instrument and vocal sits perfectly in the mix.",
   },
   {
     id: "mastering",
     icon: "wave",
-    image: "/images/service-mastering.jpg",
+    image: "images/service-mastering.jpg",
     title: "Mastering",
     text: "The final step for release-ready sound. We optimize your mix for streaming platforms, vinyl, and radio, ensuring maximum loudness and clarity.",
   },
@@ -51,31 +51,31 @@ export const services = [
 export const gearCategories = [
   {
     id: "microphones",
-    image: "/images/gear-microphones.jpg",
+    image: "images/gear-microphones.jpg",
     title: "Microphones",
     text: "Neumann U87 Ai, AKG C414, Shure SM7B",
   },
   {
     id: "consoles",
-    image: "/images/gear-console.jpg",
+    image: "images/gear-console.jpg",
     title: "Mixing Consoles",
     text: "SSL 4000 Series, Neve 5088",
   },
   {
     id: "monitors",
-    image: "/images/gear-monitors.jpg",
+    image: "images/gear-monitors.jpg",
     title: "Studio Monitors",
     text: "Adam A7X, Yamaha NS-10, Genelec 8030",
   },
   {
     id: "outboard",
-    image: "/images/gear-outboard.jpg",
+    image: "images/gear-outboard.jpg",
     title: "Preamps & Outboard",
     text: "Neve 1073, Universal Audio 1176, LA-2A",
   },
   {
     id: "headphones",
-    image: "/images/gear-headphones.jpg",
+    image: "images/gear-headphones.jpg",
     title: "Headphones",
     text: "Beyerdynamic DT 770 Pro, Sennheiser HD 600",
   },
@@ -86,25 +86,25 @@ export const team = [
     id: 1,
     name: "Timosha",
     role: "Lead Sound Engineer",
-    photo: "/images/team-timosha.jpg",
+    photo: "images/team-timosha.jpg",
   },
   {
     id: 2,
     name: "Tosha",
     role: "Mixing Engineer",
-    photo: "/images/team-tosha.jpg",
+    photo: "images/team-tosha.jpg",
   },
   {
     id: 3,
     name: "Stepan",
     role: "Mastering Engineer",
-    photo: "/images/team-stepan.jpg",
+    photo: "images/team-stepan.jpg",
   },
   {
     id: 4,
     name: "Galechka",
     role: "Manager",
-    photo: "/images/team-galechka.jpg",
+    photo: "images/team-galechka.jpg",
   },
 ];
 
